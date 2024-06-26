@@ -1,8 +1,8 @@
-# Privacy Policy for Tesseract Pro
+# Privacy Policy for {% appName /%}
 
 Last Updated: 2 July 2023
 
-This Privacy Policy outlines the practices and policies implemented by Tesseract Pro regarding the collection, use, and disclosure of personal information when you use our charting platform, Tesseract Pro. We understand the importance of privacy and are committed to protecting the confidentiality of your personal data. By accessing or using Tesseract Pro, you consent to the practices described in this Privacy Policy.
+This Privacy Policy outlines the practices and policies implemented by {% appName /%} regarding the collection, use, and disclosure of personal information when you use our charting platform, {% appName /%}. We understand the importance of privacy and are committed to protecting the confidentiality of your personal data. By accessing or using {% appName /%}, you consent to the practices described in this Privacy Policy.
 
 ## 1. Information We Collect:
 
@@ -16,17 +16,17 @@ We may collect various types of information, including personal information and 
 
 ### 1.2 Non-Personal Information:
 
-- Usage Data: We may collect non-personal information about your interactions with Tesseract Pro, including IP addresses, device information, browser type, and operating system.
-- Cookies and Similar Technologies: We may use cookies and similar technologies to collect information about your usage patterns, preferences, and to enhance your experience while using Tesseract Pro.
+- Usage Data: We may collect non-personal information about your interactions with {% appName /%}, including IP addresses, device information, browser type, and operating system.
+- Cookies and Similar Technologies: We may use cookies and similar technologies to collect information about your usage patterns, preferences, and to enhance your experience while using {% appName /%}.
 
 ## 2. Use of Information:
 
 We use the collected information for the following purposes:
 
-- To provide and maintain Tesseract Pro services.
+- To provide and maintain {% appName /%} services.
 - To process your payments and fulfill your requests.
 - To communicate with you, including responding to your inquiries or support requests.
-- To personalize and improve your experience with Tesseract Pro.
+- To personalize and improve your experience with {% appName /%}.
 - To detect and prevent fraudulent activities, security breaches, or other prohibited activities.
 - To comply with legal obligations and enforce our terms and conditions.
 
@@ -49,7 +49,7 @@ You have the right to access, update, and delete your personal information. You 
 
 ## 6. Third-Party Links:
 
-Tesseract Pro may contain links to third-party websites or services that are not owned or controlled by us. This Privacy Policy does not apply to such third-party sites or services, and we encourage you to review the privacy policies of those third parties.
+{% appName /%} may contain links to third-party websites or services that are not owned or controlled by us. This Privacy Policy does not apply to such third-party sites or services, and we encourage you to review the privacy policies of those third parties.
 
 ## 7. Changes to the Privacy Policy:
 
