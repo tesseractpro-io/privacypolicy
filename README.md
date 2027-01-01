@@ -1,6 +1,6 @@
 # Privacy Policy for {% appName /%}
 
-Last Updated: 2 July 2023
+Last Updated: 1 January 2027
 
 This Privacy Policy outlines the practices and policies implemented by {% appName /%} regarding the collection, use, and disclosure of personal information when you use our charting platform, {% appName /%}. We understand the importance of privacy and are committed to protecting the confidentiality of your personal data. By accessing or using {% appName /%}, you consent to the practices described in this Privacy Policy.
 
@@ -34,6 +34,11 @@ We use the collected information for the following purposes:
 
 We may share your personal information in the following circumstances:
 
+- Other users: When you like a tick (a trade idea that is shared in Tesseract Pro), everyone who can see that tick can see your name, your profile picture, that you like it and when you liked it. A tick in the public stream can be seen by everyone who uses Tesseract Pro, including guests without an account. A tick in a private space can be seen only by the members of that space. This also applies to likes you gave before this was added. We do not show your email address. You can take back a like at any time, and when you delete your account, your likes are removed.
+- Your profile: Everyone who uses Tesseract Pro, including guests without an account, can see your name, your username, your profile picture, whether you have a Pro subscription, when you joined, how many people follow you and how many you follow. They can also see how many ticks you posted, counting only the ticks that they may read. We do not show your email address.
+- Your ticks and replies: Your ticks, your updates to them and your replies are shown with your name, your profile picture and the time. In the public stream everyone who uses Tesseract Pro can see them, including guests without an account. In a private space only the members of that space can see them.
+- Your chat messages: Your messages are shown with your name, your profile picture and the time. Messages in a public channel of the Tesseract Pro space can be read by everyone who uses Tesseract Pro, including guests without an account. Messages in a public channel of another space can be read by the members of that space. Messages in a private channel can be read by the people in that channel and by the owner and admins of the space. Direct messages and group chats can be read by the people in them. People who can read a chat can also see your reactions, and that you are typing.
+- When you delete your account: Your profile, your ticks, your replies, your likes and your reactions are removed. Replies of others to your ticks are removed with them. The text of your chat messages is removed too. An empty "deleted message" without your name stays in its place, so that the replies of others keep their place.
 - With your consent: We may share your information with third parties if you have provided explicit consent.
 - Service Providers: We may engage third-party service providers to perform various functions on our behalf, such as hosting, data analysis, customer support, or payment processing. These service providers will have access to your personal information only as necessary to perform their functions and are obligated to maintain its confidentiality.
 - Legal Requirements: We may disclose your information if required to do so by law or in response to valid requests from public authorities.
