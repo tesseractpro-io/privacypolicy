@@ -34,6 +34,7 @@ We use the collected information for the following purposes:
 
 We may share your personal information in the following circumstances:
 
+- Other users: When you like a tick (a trade idea that is shared in Tesseract Pro), everyone who can see that tick can see your name, your profile picture, that you like it and when you liked it. A tick in the public stream can be seen by everyone who uses Tesseract Pro, including guests without an account. A tick in a private space can be seen only by the members of that space. This also applies to likes you gave before this was added. We do not show your email address. You can take back a like at any time, and when you delete your account, your likes are removed.
 - With your consent: We may share your information with third parties if you have provided explicit consent.
 - Service Providers: We may engage third-party service providers to perform various functions on our behalf, such as hosting, data analysis, customer support, or payment processing. These service providers will have access to your personal information only as necessary to perform their functions and are obligated to maintain its confidentiality.
 - Legal Requirements: We may disclose your information if required to do so by law or in response to valid requests from public authorities.
