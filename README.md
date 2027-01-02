@@ -1,6 +1,6 @@
 # Privacy Policy for {% appName /%}
 
-Last Updated: 1 January 2027
+Last Updated: 2 January 2027
 
 This Privacy Policy outlines the practices and policies implemented by {% appName /%} regarding the collection, use, and disclosure of personal information when you use our charting platform, {% appName /%}. We understand the importance of privacy and are committed to protecting the confidentiality of your personal data. By accessing or using {% appName /%}, you consent to the practices described in this Privacy Policy.
 
@@ -39,6 +39,7 @@ We may share your personal information in the following circumstances:
 - Your ticks and replies: Your ticks, your updates to them and your replies are shown with your name, your profile picture and the time. In the public stream everyone who uses Tesseract Pro can see them, including guests without an account. In a private space only the members of that space can see them.
 - Your chat messages: Your messages are shown with your name, your profile picture and the time. Messages in a public channel of the Tesseract Pro space can be read by everyone who uses Tesseract Pro, including guests without an account. Messages in a public channel of another space can be read by the members of that space. Messages in a private channel can be read by the people in that channel and by the owner and admins of the space. Direct messages and group chats can be read by the people in them. People who can read a chat can also see your reactions, and that you are typing.
 - When you delete your account: Your profile, your ticks, your replies, your likes and your reactions are removed. Replies of others to your ticks are removed with them. The text of your chat messages is removed too. An empty "deleted message" without your name stays in its place, so that the replies of others keep their place.
+- When you use Tesseract Pro as a guest, without an account: In version 2.0 and later, we remove your guest account when you have not opened Tesseract Pro for three days. What you saved as a guest, such as your charts, drawings, indicators and settings, is removed with it and cannot be brought back. A guest account that made something other people can see or use, such as a shared chart, is not removed. For up to one year we keep a scrambled code of your guest sign-in, without your name or email address, so that your browser can tell you that the guest account has ended. If you create an account before the three days are over, your work is kept.
 - With your consent: We may share your information with third parties if you have provided explicit consent.
 - Service Providers: We may engage third-party service providers to perform various functions on our behalf, such as hosting, data analysis, customer support, or payment processing. These service providers will have access to your personal information only as necessary to perform their functions and are obligated to maintain its confidentiality.
 - Legal Requirements: We may disclose your information if required to do so by law or in response to valid requests from public authorities.
